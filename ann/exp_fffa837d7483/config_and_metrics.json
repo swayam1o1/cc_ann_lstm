@@ -1,0 +1,31 @@
+{
+  "config": {
+    "model_type": "ann",
+    "train_ratio": 0.8,
+    "epochs": 30,
+    "batch_size": 128,
+    "learning_rate": 0.01,
+    "optimizer": "adam",
+    "hidden_sizes": [
+      128,
+      64,
+      32
+    ],
+    "activation": "sigmoid",
+    "dropout": 0.2,
+    "features": [
+      "cites_2021",
+      "cosine_tfidf_similarity"
+    ],
+    "target": "cites_2022",
+    "seed": 42
+  },
+  "metrics": {
+    "mse": 2.5258235931396484,
+    "rmse": 1.589283987567876,
+    "mae": 0.9627367854118347,
+    "r2": 0.6203964674403901
+  },
+  "best_epoch": 22,
+  "created_utc": "2025-12-24T23:08:02Z"
+}

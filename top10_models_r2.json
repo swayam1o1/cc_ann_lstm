@@ -1,0 +1,586 @@
+{
+  "ann": [
+    {
+      "exp_id": "exp_623529db3c78",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 50,
+        "batch_size": 128,
+        "learning_rate": 0.01,
+        "optimizer": "adam",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "leakyrelu",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 2.860769271850586,
+        "rmse": 1.6913808772274168,
+        "mae": 0.9143044352531433,
+        "r2": 0.7422929318971045
+      }
+    },
+    {
+      "exp_id": "exp_1e8903a9a54d",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 30,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "relu",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 2.9110829830169678,
+        "rmse": 1.7061896093391753,
+        "mae": 0.927019476890564,
+        "r2": 0.7377605190303032
+      }
+    },
+    {
+      "exp_id": "exp_1f17a34701f7",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 50,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "relu",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 2.915944814682007,
+        "rmse": 1.707613777960932,
+        "mae": 0.9072887897491455,
+        "r2": 0.7373225456838978
+      }
+    },
+    {
+      "exp_id": "exp_659306c0ef95",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 40,
+        "batch_size": 128,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "leakyrelu",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 3.005054473876953,
+        "rmse": 1.7335092944305066,
+        "mae": 0.8742451071739197,
+        "r2": 0.7292952661164276
+      }
+    },
+    {
+      "exp_id": "exp_2700e3465138",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 50,
+        "batch_size": 8,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "leakyrelu",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 3.005448341369629,
+        "rmse": 1.7336228947985282,
+        "mae": 1.0191384553909302,
+        "r2": 0.7292597977122921
+      }
+    },
+    {
+      "exp_id": "exp_12ebabfa4018",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 50,
+        "batch_size": 8,
+        "learning_rate": 0.003,
+        "optimizer": "adam",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "leakyrelu",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 3.013174533843994,
+        "rmse": 1.7358498016372252,
+        "mae": 0.9532766938209534,
+        "r2": 0.7285637991415375
+      }
+    },
+    {
+      "exp_id": "exp_5356cebdae04",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 30,
+        "batch_size": 16,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "tanh",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 3.0210440158843994,
+        "rmse": 1.7381150755586925,
+        "mae": 0.7990668416023254,
+        "r2": 0.7278548760029677
+      }
+    },
+    {
+      "exp_id": "exp_19446a8adbbe",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 40,
+        "batch_size": 8,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "leakyrelu",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 3.0336954593658447,
+        "rmse": 1.7417506880624003,
+        "mae": 0.9855058789253235,
+        "r2": 0.7267152045632792
+      }
+    },
+    {
+      "exp_id": "exp_19ea198c44c9",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 20,
+        "batch_size": 8,
+        "learning_rate": 0.01,
+        "optimizer": "adam",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "tanh",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 3.046619176864624,
+        "rmse": 1.7454567244319248,
+        "mae": 0.8167762756347656,
+        "r2": 0.7255509976325583
+      }
+    },
+    {
+      "exp_id": "exp_1da4ef7199b1",
+      "config": {
+        "model_type": "ann",
+        "train_ratio": 0.6,
+        "epochs": 50,
+        "batch_size": 16,
+        "learning_rate": 0.003,
+        "optimizer": "adam",
+        "hidden_sizes": [
+          128,
+          64,
+          32
+        ],
+        "activation": "leakyrelu",
+        "dropout": 0.2,
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42
+      },
+      "metrics": {
+        "mse": 3.0523386001586914,
+        "rmse": 1.7470943306412197,
+        "mae": 0.8258357644081116,
+        "r2": 0.7250357735086871
+      }
+    }
+  ],
+  "lstm": [
+    {
+      "exp_id": "exp_3449aafc3af0",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 40,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "optimizer": "adam",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "tanh",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 2.8428280353546143,
+        "rmse": 1.686068810978548,
+        "mae": 0.7892155051231384,
+        "r2": 0.7439091385084828
+      }
+    },
+    {
+      "exp_id": "exp_4258062f51e4",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 40,
+        "batch_size": 16,
+        "learning_rate": 0.003,
+        "optimizer": "adam",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "leakyrelu",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.003713846206665,
+        "rmse": 1.7331225710279885,
+        "mae": 0.8716520071029663,
+        "r2": 0.729416036668143
+      }
+    },
+    {
+      "exp_id": "exp_2cd68a1c2dff",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 30,
+        "batch_size": 64,
+        "learning_rate": 0.01,
+        "optimizer": "adam",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "sigmoid",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.004652738571167,
+        "rmse": 1.7333934171362158,
+        "mae": 0.9813733100891113,
+        "r2": 0.72933145490631
+      }
+    },
+    {
+      "exp_id": "exp_6c912ebe357a",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 50,
+        "batch_size": 64,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "relu",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.0272088050842285,
+        "rmse": 1.7398875840364596,
+        "mae": 0.9441624283790588,
+        "r2": 0.7272995433432374
+      }
+    },
+    {
+      "exp_id": "exp_369e7e3ff5db",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 20,
+        "batch_size": 128,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "relu",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.0499932765960693,
+        "rmse": 1.7464229947512915,
+        "mae": 0.8742014765739441,
+        "r2": 0.7252470372229248
+      }
+    },
+    {
+      "exp_id": "exp_3f2a2a558d85",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 30,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "optimizer": "adam",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "relu",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.065420627593994,
+        "rmse": 1.7508342661697007,
+        "mae": 1.0089112520217896,
+        "r2": 0.7238573071777371
+      }
+    },
+    {
+      "exp_id": "exp_0374f651e482",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 40,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "elu",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.0670206546783447,
+        "rmse": 1.7512911393250252,
+        "mae": 0.8721874952316284,
+        "r2": 0.7237131664648739
+      }
+    },
+    {
+      "exp_id": "exp_4bd6be81120f",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 20,
+        "batch_size": 128,
+        "learning_rate": 0.01,
+        "optimizer": "rmsprop",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "tanh",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.0712523460388184,
+        "rmse": 1.752498886173346,
+        "mae": 0.8991783857345581,
+        "r2": 0.7233319552777748
+      }
+    },
+    {
+      "exp_id": "exp_10592508c20b",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 30,
+        "batch_size": 64,
+        "learning_rate": 0.01,
+        "optimizer": "adam",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "relu",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.0821709632873535,
+        "rmse": 1.7556112790955045,
+        "mae": 0.9248102307319641,
+        "r2": 0.7223483744792247
+      }
+    },
+    {
+      "exp_id": "exp_6e62cd3ece9f",
+      "config": {
+        "model_type": "lstm",
+        "train_ratio": 0.6,
+        "epochs": 40,
+        "batch_size": 32,
+        "learning_rate": 0.003,
+        "optimizer": "rmsprop",
+        "hidden_size": 32,
+        "num_layers": 2,
+        "dropout": 0.2,
+        "head_activation": "elu",
+        "features": [
+          "cites_2021",
+          "cosine_tfidf_similarity"
+        ],
+        "target": "cites_2022",
+        "seed": 42,
+        "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+      },
+      "metrics": {
+        "mse": 3.0907859802246094,
+        "rmse": 1.7580631331737235,
+        "mae": 0.8058673143386841,
+        "r2": 0.7215723071514643
+      }
+    }
+  ]
+}

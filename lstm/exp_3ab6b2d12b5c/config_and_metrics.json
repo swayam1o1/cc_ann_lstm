@@ -1,0 +1,29 @@
+{
+  "config": {
+    "model_type": "lstm",
+    "train_ratio": 0.8,
+    "epochs": 50,
+    "batch_size": 8,
+    "learning_rate": 0.0001,
+    "optimizer": "adam",
+    "hidden_size": 32,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "head_activation": "tanh",
+    "features": [
+      "cites_2021",
+      "cosine_tfidf_similarity"
+    ],
+    "target": "cites_2022",
+    "seed": 42,
+    "sequence_representation": "[cites_2021, cosine_tfidf_similarity] as 2 timesteps"
+  },
+  "metrics": {
+    "mse": 4.1745710372924805,
+    "rmse": 2.043176702415256,
+    "mae": 1.5473761558532715,
+    "r2": 0.3726078452402457
+  },
+  "best_epoch": 49,
+  "created_utc": "2025-12-25T00:26:09Z"
+}

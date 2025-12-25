@@ -1,0 +1,12 @@
+Merged dataset size: 1298
+Device: mps
+Traceback (most recent call last):
+  File "/Users/swayamprabha/Downloads/citationcountmac-main/ann_lstm_tuning.py", line 495, in <module>
+    main()
+  File "/Users/swayamprabha/Downloads/citationcountmac-main/ann_lstm_tuning.py", line 422, in main
+    write_experiment(
+  File "/Users/swayamprabha/Downloads/citationcountmac-main/ann_lstm_tuning.py", line 327, in write_experiment
+    exp_dir.mkdir(parents=True, exist_ok=False)
+  File "/Library/Frameworks/Python.framework/Versions/3.10/lib/python3.10/pathlib.py", line 1175, in mkdir
+    self._accessor.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: 'ann/exp_0becba620175'
